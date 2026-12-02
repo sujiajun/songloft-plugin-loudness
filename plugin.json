@@ -1,0 +1,12 @@
+{
+  "name": "MP3 响度统一",
+  "version": "1.1.0",
+  "description": "选择服务端目录，使用内置 FFmpeg 将 MP3 统一至可输入目标响度；保留原文件，生成同名输出并校验嵌入歌词。",
+  "entryPath": "mp3-loudness",
+  "main": "main.js",
+  "license": "MIT",
+  "renderEngine": "webview",
+  "permissions": ["storage", "fs", "fs:music", "fs:external", "command", "songs.read"],
+  "externalPaths": [],
+  "icon": "icon.svg"
+}
